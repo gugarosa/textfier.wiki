@@ -1,1 +1,1 @@
-[`textfier`](https://github.com/gugarosa/textfier)© Copyright 2020 – Licensed by [GPL-3.0](https://github.com/gugarosa/textfier/blob/master/LICENSE)
+[`textfier`](https://github.com/gugarosa/textfier)© Copyright 2021 – Licensed by [GPL-3.0](https://github.com/gugarosa/textfier/blob/master/LICENSE)
